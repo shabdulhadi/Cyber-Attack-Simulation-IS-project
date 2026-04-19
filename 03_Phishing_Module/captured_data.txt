@@ -1,0 +1,2 @@
+Captured -> Roll: bitf24m015 | Password: 123
+Captured -> Roll: bitf24m015 | Password: aaa
